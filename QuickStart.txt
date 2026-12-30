@@ -1,0 +1,30 @@
+SpeakerSwitch for Windows x64
+
+Extract the ZIP before starting the app. No installation is required.
+
+1. Run "SpeakerSwitch Tray.cmd" to show the current mode by the clock.
+   The launcher leaves the current speaker configuration unchanged.
+2. Click the 2.0 or 5.1 icon to switch. Check the hidden icons under the
+   taskbar arrow if the icon is missing.
+3. Right-click and open "Sample rate and bit depth" to choose a format.
+   The check mark indicates the current setting. Choosing a format keeps
+   the speaker layout unchanged.
+4. The same menu lets you choose an output or enable the Pause hotkey.
+   Choose "Language / Язык" > English to override the Windows language.
+
+Running SpeakerSwitch.exe directly switches immediately and exits.
+Pin it to the taskbar if you prefer a single click without a tray app.
+Run SpeakerSwitch.exe /status to display the current mode without changes.
+Run SpeakerSwitch.exe /format 24 96000 to select 24-bit PCM at 96 kHz.
+
+Right-click the tray icon and check "Start with Windows" to start silently
+when you sign in. Uncheck it to turn off automatic startup. The running
+app stays open and the speaker layout stays the same.
+The tray icon waits for your receiver. Manual switches still show the result.
+
+The selected output must support stereo and 5.1 PCM at the same sample rate
+and bit depth. Playback can pause briefly while Windows changes the format.
+If a player keeps using the old layout, restart playback.
+
+Full guide and source code
+https://github.com/justsmokeadfly/SpeakerSwitch

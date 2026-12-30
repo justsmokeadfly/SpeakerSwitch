@@ -1,0 +1,11 @@
+/obj/
+/dist/
+/.vs/
+*.exe
+*.lnk
+*.ico
+*.pdb
+*.zip
+*.user
+Thumbs.db
+Desktop.ini
